@@ -58,3 +58,12 @@ Transitioning from 8-bit Grayscale to 24-bit RGB processing.
 Implementing a hardware RGB to YCbCr converter to apply convolutions strictly to the Luma (Y) channel, saving logic resources.
 
 Replacing VIO controls with an AXI4-Lite interface to allow filter threshold configuration directly via a MicroBlaze/Zynq processor or Python script.
+
+<img width="1280" height="485" alt="image" src="https://github.com/user-attachments/assets/9c1cfed6-9f40-4f13-809c-1704472da972" />
+<img width="1919" height="729" alt="image" src="https://github.com/user-attachments/assets/c9bf7a67-63e3-452d-8235-c95a8f08f2b2" />
+<img width="1919" height="729" alt="image" src="https://github.com/user-attachments/assets/779e1a5a-4f84-4f5a-b85d-2ca3d2556ddc" />
+<img width="1919" height="722" alt="image" src="https://github.com/user-attachments/assets/ec03e002-8809-48c2-a6df-00a3c128d65b" />
+<img width="1919" height="748" alt="image" src="https://github.com/user-attachments/assets/b60b0779-1d14-429f-9bc9-4ace996170e4" />
+
+
+
